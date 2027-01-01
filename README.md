@@ -29,10 +29,17 @@ What each vendor sells, and how far along your bounties are. Bungie lets no app 
 ![Vendors](docs/vendors.webp)
 ![Bounties](docs/bounties.webp)
 
-### Small pinned window
-The pin keeps a small window on top of the game, a little see-through, in whichever corner you drag it to.
+### Small window
+The button with the little screen on it switches to a small window for a corner of the game, and back.
 
-<p align="center"><img src="docs/pinned.webp" width="380" alt="The pinned window"></p>
+<p align="center"><img src="docs/small.webp" width="380" alt="The small window"></p>
+
+### Pin, drag and opacity
+- **Pin** keeps either window always on top. Without it, Satchel goes away when you click back into the game.
+- **Drag** a window by its top bar. It opens there again next time.
+- **Opacity** is set for each window in Settings.
+
+<p align="center"><img src="docs/settings.webp" width="600" alt="Settings"></p>
 
 ### Eight color themes
 
